@@ -1,0 +1,19 @@
+.p-div{
+    width: 80rem;
+    height: 30rem;
+    border: 1rem solid black;
+    background-color: #82e0aa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-div{
+    height 80vh
+    width 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
